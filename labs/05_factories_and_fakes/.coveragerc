@@ -1,0 +1,5 @@
+[run]
+# 这里的 test/* 对应你的文件夹名称，如果是 tests 则改为 tests/*
+omit = 
+    test/*
+    tests/*
